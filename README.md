@@ -1,6 +1,6 @@
 # Hamza Sibaan — Portfolio
 
-A responsive personal cybersecurity portfolio built with **HTML5 and CSS3 only** (no JavaScript).
+A responsive personal cybersecurity portfolio built with **HTML5 and CSS3 
 
 ## Files
 - `index.html` — portfolio landing page and sections
