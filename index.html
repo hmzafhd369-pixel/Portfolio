@@ -1,145 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Hamza Sibaan — Cybersecurity student focused on Blue Team operations, SOC, DFIR and XDR.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Hamza Sibaan | Cybersecurity Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Hamza Sibaan — Cybersecurity Student and Blue Team Enthusiast">
+<title>Hamza Sibaan | Cybersecurity Portfolio</title>
+<style>
+:root{--blue:#2864d9;--ink:#172033;--muted:#647187;--line:#e6ebf3;--pale:#f4f8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;background:#fff}.nav{display:flex;justify-content:space-between;align-items:center}.brand{font-size:24px;font-weight:800;color:var(--blue)}nav{display:flex;gap:25px;font-size:14px;font-weight:600}nav a:hover,.link{color:var(--blue)}
+.hero{background:linear-gradient(120deg,#f1f6ff,#fff 70%);padding:85px 0}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center}.eyebrow,.tag{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.5px}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.08;letter-spacing:-2px;margin:18px 0}.hero h1 span,h2 span{color:var(--blue)}.subtitle{font-size:19px;font-weight:700}.intro{max-width:620px;color:var(--muted)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-block;padding:12px 19px;border-radius:8px;font-weight:700;font-size:14px}.primary{background:var(--blue);color:white}.secondary{border:1px solid #a9c3ee;color:#2454a0}.photo{width:270px;height:310px;object-fit:cover;object-position:center 30%;border:7px solid white;border-radius:24px;box-shadow:0 18px 55px #2454a022;display:block;margin:auto;background:#eaf1ff}
+section.content{padding:75px 0}.soft{background:#f7f9fc}h2{font-size:34px;line-height:1.2;margin:10px 0 28px}h3{margin:8px 0;font-size:19px}.muted,p{color:var(--muted)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{padding:23px;border:1px solid var(--line);border-radius:13px;background:#fff}.card p{margin-bottom:0;font-size:14px}.project{max-width:720px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0}.tags span{font-size:11px;color:#315d9e;background:#edf4ff;padding:5px 10px;border-radius:20px}
+footer{padding:25px 0;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:700px){nav{gap:10px;font-size:12px;flex-wrap:wrap;justify-content:flex-end}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr;gap:35px}.photo{width:220px;height:255px}.grid3,.grid2{grid-template-columns:1fr}section.content{padding:55px 0}h2{font-size:29px}}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">Hamza<span>.</span></a>
-      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
-      <label class="menu-button" for="nav-toggle"><span></span><span></span><span></span></label>
-      <div class="nav-links">
-        <a class="active" href="#home">Home</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-glow glow-one"></div>
-      <div class="hero-glow glow-two"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow"><span class="status-dot"></span> Cybersecurity Student</span>
-          <h1>Building a safer <span>digital world.</span></h1>
-          <h2>Cybersecurity Student <span class="dash">|</span> Blue Team Enthusiast</h2>
-          <p class="hero-description">I'm Hamza Sibaan, a cybersecurity student interested in defending systems, investigating security incidents, and building practical security solutions.</p>
-          <div class="quick-info">
-            <p><span class="info-icon">⌖</span> Yemen</p>
-            <p><span class="info-icon">⌘</span> International University of Technology Twintech</p>
-            <p><span class="info-icon">✉</span> Contact details available on request</p>
-          </div>
-          <div class="hero-actions">
-            <a class="button button-primary" href="cv.html">View / Save CV <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="#contact">Contact Me</a>
-          </div>
-          <div class="hero-footnote"><span></span> Open to learning, collaboration, and practical experience</div>
-        </div>
-        <div class="hero-visual">
-          <div class="orbit orbit-large"></div>
-          <div class="orbit orbit-small"></div>
-          <div class="profile-frame">
-            <div class="profile-inner profile-photo">
-              <img src="logo.png" alt="Hamza Sibaan — profile photo">
-            </div>
-            <span class="corner corner-tl"></span><span class="corner corner-br"></span>
-          </div>
-          <div class="floating-card card-top"><span class="mini-icon">⌁</span><span><b>Blue Team</b><small>Defensive security</small></span></div>
-          <div class="floating-card card-bottom"><span class="mini-icon">⌘</span><span><b>Learning by building</b><small>Practical projects</small></span></div>
-          <div class="visual-dot dot-a"></div><div class="visual-dot dot-b"></div>
-        </div>
-      </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
-    </section>
-
-    <section class="section content-section" id="about">
-      <div class="container">
-        <div class="section-heading"><span class="section-kicker">01 / ABOUT</span><h2>Curious mind. <span>Defensive mindset.</span></h2></div>
-        <div class="about-grid">
-          <p class="about-lead">I’m developing my knowledge in cybersecurity with a particular interest in understanding threats and improving how systems are monitored, investigated, and protected.</p>
-          <div class="about-note"><span class="note-mark">“</span><p>My goal is to turn what I learn into useful, well-documented security projects.</p></div>
-        </div>
-        <div class="focus-list">
-          <div><span>01</span><b>Security Operations</b><small>SOC workflows and monitoring</small></div>
-          <div><span>02</span><b>Digital Forensics</b><small>DFIR and incident investigation</small></div>
-          <div><span>03</span><b>Threat Detection</b><small>Defensive analysis and response</small></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section soft-section" id="experience">
-      <div class="container">
-        <div class="section-heading"><span class="section-kicker">02 / EXPERIENCE</span><h2>Learning through <span>practice.</span></h2></div>
-        <div class="timeline-card">
-          <div class="timeline-mark"></div>
-          <div><span class="tag">CURRENT FOCUS</span><h3>Cybersecurity Student & Independent Learner</h3><p class="muted">Ongoing</p><p>Building foundational knowledge and practical skills in defensive cybersecurity, security operations, and incident investigation.</p></div>
-        </div>
-        <p class="section-footnote">This portfolio lists learning and project work only; professional employment history can be added when available.</p>
-      </div>
-    </section>
-
-    <section class="section content-section" id="education">
-      <div class="container">
-        <div class="section-heading"><span class="section-kicker">03 / EDUCATION</span><h2>Academic <span>background.</span></h2></div>
-        <article class="education-card">
-          <div class="edu-icon">✦</div>
-          <div><span class="tag">UNDERGRADUATE STUDIES</span><h3>International University of Technology Twintech (IUTT)</h3><p class="muted">Yemen · Cybersecurity</p><p>Year 2 · Semester 4</p></div>
-          <span class="edu-date">CURRENT</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="section soft-section" id="skills">
-      <div class="container">
-        <div class="section-heading"><span class="section-kicker">04 / SKILLS & INTERESTS</span><h2>Areas I'm <span>exploring.</span></h2></div>
-        <div class="skills-grid">
-          <article class="skill-card"><span class="skill-number">01</span><h3>Blue Team</h3><p>Defensive security concepts and workflows.</p></article>
-          <article class="skill-card"><span class="skill-number">02</span><h3>SOC</h3><p>Security monitoring and alert triage concepts.</p></article>
-          <article class="skill-card"><span class="skill-number">03</span><h3>DFIR</h3><p>Digital forensics and incident response.</p></article>
-          <article class="skill-card"><span class="skill-number">04</span><h3>XDR</h3><p>Interest in extended detection and response.</p></article>
-        </div>
-        <p class="section-footnote">These are current study and interest areas, not a claim of professional certification or proficiency.</p>
-      </div>
-    </section>
-
-    <section class="section content-section" id="projects">
-      <div class="container">
-        <div class="section-heading"><span class="section-kicker">05 / PROJECTS</span><h2>Ideas becoming <span>real work.</span></h2></div>
-        <article class="project-card">
-          <div class="project-topline"><span class="tag">PERSONAL PROJECT</span><span class="project-symbol">K/</span></div>
-          <h3>KOMIL SOC</h3>
-          <p>A personal Blue Team platform concept focused on analyst-driven file triage, security investigation workflows, and incident reporting.</p>
-          <div class="project-tags"><span>SOC</span><span>DFIR</span><span>XDR</span><span>Blue Team</span></div>
-          <a class="text-link" href="https://github.com/hmzafhd369-pixel/Komil_SOC" target="_blank" rel="noopener">Explore project <span>↗</span></a>
-        </article>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="container contact-wrap">
-        <div><span class="section-kicker">06 / CONTACT</span><h2>Let’s connect and <span>learn together.</span></h2><p>For collaboration, learning opportunities, or cybersecurity discussions, you can reach me through my professional profiles.</p></div>
-        <div class="contact-links">
-          <a href="https://github.com/hmzafhd369-pixel" target="_blank" rel="noopener"><span>GitHub</span><b>↗</b></a>
-          <a href="#" aria-label="LinkedIn profile to be added"><span>LinkedIn <small>(profile link to be added)</small></span><b>↗</b></a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer"><div class="container"><a class="brand" href="#home">Hamza<span>.</span></a><p>Designed with purpose. Built with HTML & CSS.</p><span>© 2026 Hamza Sibaan</span></div></footer>
-</body>
-</html>
+<header><div class="wrap nav"><a class="brand" href="#home">Hamza.</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">CYBERSECURITY STUDENT</div><h1>Building a safer <span>digital world.</span></h1><div class="subtitle">Cybersecurity Student | Blue Team Enthusiast</div><p class="intro">I'm Hamza Sibaan, a cybersecurity student interested in defending systems, investigating security incidents, and building practical security solutions.</p><p>Yemen · International University of Technology Twintech (IUTT)</p><div class="actions"><a class="btn primary" href="cv.html">View / Save CV ↗</a><a class="btn secondary" href="#contact">Contact Me</a></div></div><div><img class="photo" src="logo.png" alt="Hamza Sibaan profile photo"></div></div></section>
+<section class="content" id="about"><div class="wrap"><div class="eyebrow">01 / ABOUT</div><h2>Curious mind. <span>Defensive mindset.</span></h2><p class="intro">I'm developing my knowledge in cybersecurity, with a particular interest in understanding threats and improving how systems are monitored, investigated, and protected.</p><div class="grid3"><article class="card"><div class="tag">01</div><h3>Security Operations</h3><p>SOC workflows and monitoring.</p></article><article class="card"><div class="tag">02</div><h3>Digital Forensics</h3><p>DFIR and incident investigation.</p></article><article class="card"><div class="tag">03</div><h3>Threat Detection</h3><p>Defensive analysis and response.</p></article></div></div></section>
+<section class="content soft" id="education"><div class="wrap"><div class="eyebrow">02 / EDUCATION</div><h2>Academic <span>background.</span></h2><article class="card"><div class="tag">CURRENT STUDIES</div><h3>International University of Technology Twintech (IUTT)</h3><p>Cybersecurity · Year 2 · Semester 4 · Yemen</p></article></div></section>
+<section class="content" id="skills"><div class="wrap"><div class="eyebrow">03 / SKILLS & INTERESTS</div><h2>Areas I'm <span>exploring.</span></h2><div class="grid2"><article class="card"><h3>Blue Team</h3><p>Defensive security concepts and workflows.</p></article><article class="card"><h3>SOC</h3><p>Security monitoring and alert triage concepts.</p></article><article class="card"><h3>DFIR</h3><p>Digital forensics and incident response.</p></article><article class="card"><h3>XDR</h3><p>Interest in extended detection and response.</p></article></div><p><small>These are current study and interest areas, not claims of professional certification.</small></p></div></section>
+<section class="content soft" id="projects"><div class="wrap"><div class="eyebrow">04 / PROJECTS</div><h2>Ideas becoming <span>real work.</span></h2><article class="card project"><div class="tag">PERSONAL PROJECT</div><h3>KOMIL SOC</h3><p>A personal Blue Team platform concept focused on analyst-driven file triage, security investigation workflows, and incident reporting.</p><div class="tags"><span>SOC</span><span>DFIR</span><span>XDR</span><span>Blue Team</span></div><a class="link" href="https://github.com/hmzafhd369-pixel/Komil_SOC" target="_blank" rel="noopener">Explore project ↗</a></article></div></section>
+<section class="content" id="contact"><div class="wrap"><div class="eyebrow">05 / CONTACT</div><h2>Let's connect and <span>learn together.</span></h2><p>For collaboration, learning opportunities, or cybersecurity discussions:</p><p><a class="link" href="https://github.com/hmzafhd369-pixel" target="_blank" rel="noopener">GitHub profile ↗</a></p></div></section>
+</main><footer><div class="wrap foot"><strong>Hamza Sibaan</strong><span>Designed with purpose · Built with HTML & CSS · © 2026</span></div></footer>
+</body></html>
